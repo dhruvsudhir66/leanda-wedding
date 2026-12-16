@@ -40,7 +40,7 @@ export function Hero() {
           filter: "brightness(0.96) contrast(1.06) saturate(0.92)",
         }}
       >
-        <source src="/videos/hero.mp4" type="video/mp4" />
+        <source src="https://media.wyvernstack.com/wedding_video_enhanced_1080p.mp4" type="video/mp4" />
       </video>
 
       {/* Base cinematic olive tint */}
