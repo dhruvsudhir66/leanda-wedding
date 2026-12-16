@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, type CSSProperties } from "react";
@@ -66,27 +65,19 @@ export function SaveTheDate() {
 
       {/* Content */}
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-5xl flex-1 flex-col items-center px-5 pb-8 pt-9 text-center sm:px-10 sm:pb-12 sm:pt-12">
-
         {/* Top section */}
         <header className="flex w-full shrink-0 flex-col items-center">
           <div className="scale-[0.85] sm:scale-100">
             <Monogram />
           </div>
 
-          <p className="mt-6 text-[9px] font-medium uppercase tracking-[0.25em] text-[#F2E8D7] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] sm:mt-9 sm:text-xs sm:tracking-[0.32em]">
-            Together with their families
-          </p>
-
-          <span className="mt-4 h-px w-9 bg-[#E4D4B8]/85 sm:mt-5 sm:w-11" />
-
-          <p className="mt-4 text-[9px] font-medium uppercase tracking-[0.22em] text-[#F2E8D7] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] sm:mt-5 sm:text-xs sm:tracking-[0.3em]">
-            Joyfully invite you to celebrate
+          <p className="mt-7 text-[9px] font-medium uppercase tracking-[0.2em] text-[#F2E8D7] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] sm:mt-9 sm:text-xs sm:tracking-[0.3em]">
+            Together with their families, joyfully invite you to celebrate
           </p>
         </header>
 
         {/* Wedding information */}
         <section className="mt-auto flex w-full shrink-0 flex-col items-center pb-1 pt-12 sm:pb-2 sm:pt-16">
-
           {/* Wedding title */}
           <p className="mb-2 text-[9px] font-medium uppercase tracking-[0.32em] text-[#E4D4B8] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] sm:mb-3 sm:text-xs sm:tracking-[0.4em]">
             The Wedding Of
@@ -94,9 +85,7 @@ export function SaveTheDate() {
 
           {/* Couple names */}
           <h1 className="w-full whitespace-nowrap text-center font-script text-[clamp(2.65rem,9.5vw,4.5rem)] leading-[1.15] text-[#E8D8BD] drop-shadow-[0_3px_12px_rgba(0,0,0,0.95)]">
-            <span className="font-script-initial">
-              {firstName.charAt(0)}
-            </span>
+            <span className="font-script-initial">{firstName.charAt(0)}</span>
             {firstName.slice(1)}
             {remainingNames}
           </h1>
@@ -104,9 +93,7 @@ export function SaveTheDate() {
           {/* Decorative divider */}
           <div className="mt-6 flex items-center justify-center gap-3 sm:mt-9">
             <span className="h-px w-8 bg-[#E4D4B8]/85 sm:w-10" />
-            <span className="text-xs text-[#E8D8BD] sm:text-sm">
-              ✧
-            </span>
+            <span className="text-xs text-[#E8D8BD] sm:text-sm">✧</span>
             <span className="h-px w-8 bg-[#E4D4B8]/85 sm:w-10" />
           </div>
 
