@@ -1,0 +1,135 @@
+
+@import "tailwindcss";
+
+:root {
+  --forest: #26382d;
+  --forest-deep: #1d2b23;
+  --olive: #68765a;
+  --ivory: #d9cfab;
+  --paper: #eeece3;
+  --ink: #30352e;
+  --muted: #777a70;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--font-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #a9b39a;
+  color: #1d2b23;
+}
+
+.font-editorial {
+  font-family: var(--font-editorial), Georgia, serif;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+/* Alternative script font for a clearly recognisable capital initial */
+.font-script-initial {
+  font-family: var(--font-script-initial), cursive;
+}
+
+.cover-shell {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  overflow: hidden;
+  color: #fffdf5;
+  background: var(--forest-deep);
+}
+
+.cover-shell::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background-image: var(--cover-image);
+  background-position: center;
+  background-size: cover;
+  transform: scale(1.015);
+  animation: cover-settle 1.4s ease-out both;
+}
+
+.cover-shell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(17, 28, 21, .48) 0%,
+      rgba(17, 28, 21, .22) 34%,
+      rgba(17, 28, 21, .50) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(17, 28, 21, .20),
+      transparent 55%,
+      rgba(17, 28, 21, .12)
+    );
+}
+
+.cover-content {
+  text-shadow: 0 2px 24px rgba(0, 0, 0, .18);
+}
+
+.cover-rule {
+  width: 72px;
+  height: 1px;
+  background: rgba(255, 255, 255, .76);
+}
+
+.outline-link {
+  border: 1px solid rgba(255, 255, 255, .78);
+  color: #fffdf5;
+  transition:
+    background-color .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+}
+
+.outline-link:hover,
+.outline-link:focus-visible {
+  background: #fffdf5;
+  color: var(--forest-deep);
+  border-color: #fffdf5;
+}
+
+@keyframes cover-settle {
+  from {
+    opacity: .65;
+    transform: scale(1.045);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1.015);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
