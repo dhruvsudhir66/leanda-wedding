@@ -12,7 +12,7 @@ import { Footer } from "@/components/wedding/Footer";
 export default function InvitationPage() {
   return (
     <main>
-      <Navigation />
+      {/* <Navigation /> */}
       <Hero />
       <Story />
       <TheCouple />

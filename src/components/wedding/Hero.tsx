@@ -5,6 +5,8 @@ import { wedding } from "@/config/wedding";
 
 export function Hero() {
   const displayNames = wedding.couple.displayNames;
+  const monogram = wedding.couple.monogram;
+
   const firstSpaceIndex = displayNames.indexOf(" ");
 
   const firstName =
@@ -40,7 +42,10 @@ export function Hero() {
           filter: "brightness(0.96) contrast(1.06) saturate(0.92)",
         }}
       >
-        <source src="https://media.wyvernstack.com/wedding_video_enhanced_1080p.mp4" type="video/mp4" />
+        <source
+          src="https://media.wyvernstack.com/wedding_video_enhanced_1080p.mp4"
+          type="video/mp4"
+        />
       </video>
 
       {/* Base cinematic olive tint */}
@@ -66,6 +71,30 @@ export function Hero() {
         aria-hidden="true"
         className="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-[#10150F]/15"
       />
+
+      {/* Top-centered monogram */}
+      <div
+        aria-label={`${displayNames} monogram`}
+        className="
+          absolute
+          top-[8svh]
+          left-1/2
+          z-10
+          -translate-x-1/2
+          flex
+          items-center
+          justify-center
+          font-script
+          text-5xl
+          leading-none
+          text-[#E8D8BD]
+          drop-shadow-[0_3px_12px_rgba(0,0,0,0.85)]
+          sm:top-[7svh]
+          sm:text-6xl
+        "
+      >
+        {monogram}
+      </div>
 
       {/* Couple details */}
       <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center">
