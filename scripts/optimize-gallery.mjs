@@ -2,8 +2,8 @@
 import sharp from "sharp";
 import path from "node:path";
 
-const input = "public/images/gallery/gallery-3.webp";
-const output = "public/images/gallery/gallery-3.webp";
+const input = "public/images/story.jpeg";
+const output = "public/images/story.webp";
 
 await sharp(input)
   .rotate()
